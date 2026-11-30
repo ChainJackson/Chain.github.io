@@ -17,13 +17,15 @@ Department of Engineering Mechanics, [Zhejiang University](https://www.zju.edu.c
 * **Email:** <br>
 Primary: lzcchen [at] zju.edu.cn <br>
 Alternate: lzcchenzju [at] gmail.com <br>
-<br> **Researchers are welcome to exchange ideas and collaborate!** <br>
+**Researchers are welcome to exchange ideas and collaborate!** <br>
 
 # Research
 **Tactile Perception and Surface/Interface Intelligence (接触感知与表界面智能)**:
+* Multiphysics coupling (多物理场耦合)
 * Contact mechanics (接触力学)
 * Mechanics of puncture and fracture (穿刺与断裂力学)
 * Tactile perception for robots (机器触觉感知)
+* Biomechanics (生物力学)
 
 # News
 <div style="max-height: 200px; overflow-y: auto; border: 1px solid #ddd; padding: 10px;">
