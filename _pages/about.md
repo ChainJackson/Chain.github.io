@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Lizichen Chen[📄](http://chainjackson.github.io/Chain.github.io/files/CV_Lizichen%20CHEN_Latex.pdf) is a Ph.D. student in Department of Engineering Mechanics, Zhejiang University, supervised by Prof. [Weiqiu Chen](https://scholar.google.com/citations?user=VJFMmQMAAAAJ&hl=en&oi=ao) and Prof. [C.W. Lim](https://scholar.google.com/citations?user=50FxROwAAAAJ&hl=en). Chen received his B.E. degree from Chu Kochen Honors College of Zhejiang University, China, in 2024. His research interests include **contact mechanics and tactile sensing**, **mechanics of puncture and fracture**, **computational mechanics and machine learning**, **biomechanics and medicine**, **mechanical metastructures**. He has published over 20 papers with collaborators in applied mathematics and mechanics journals, including *J. Mech. Phys. Solids*. He has led or participated in several projects, including the NSFC Basic Research Project for Young Students, and the NSFC Major Program. He was awarded the Young Elite Scientist Sponsorship Program from CAST, and the Qiushi Rising Star Program from Zhejiang University.
+Lizichen Chen[📄](http://chainjackson.github.io/Chain.github.io/files/CV_Lizichen%20CHEN_Latex.pdf) is a Ph.D. student in Department of Engineering Mechanics, Zhejiang University, supervised by Prof. [Weiqiu Chen](https://scholar.google.com/citations?user=VJFMmQMAAAAJ&hl=en&oi=ao) and Prof. [C.W. Lim](https://scholar.google.com/citations?user=50FxROwAAAAJ&hl=en). Chen received his B.E. degree from Chu Kochen Honors College of Zhejiang University, China, in 2024. His research interests include solid mechanics, biomechanics, AI for science, and robotics. He has published over 20 papers with collaborators in international journals, including *J. Mech. Phys. Solids*. He has led or participated in several projects, including the NSFC Basic Research Project for Young Students, and the NSFC Major Program. He was awarded the Young Elite Scientist Sponsorship Program from CAST, and the Qiushi Rising Star Program from Zhejiang University.
 
 # Contact
 * **Address:** <br>
@@ -22,9 +22,9 @@ Alternate: lzcchenzju [at] gmail.com <br>
 # Research
 * Contact mechanics and tactile sensing (接触力学与触觉感知)
 * Mechanics of puncture and fracture (穿刺与断裂力学)
-* Computational mechanics and machine learning (计算力学与机器学习)
+* AI for science (人工智能驱动科学研究)
 * Biomechanics and medicine (生物力学与医学)
-* Mechanical metastructures (机械超结构)
+* Design of mechanical structures (机械结构设计)
 
 # News
 <div style="max-height: 200px; overflow-y: auto; border: 1px solid #ddd; padding: 10px;">
