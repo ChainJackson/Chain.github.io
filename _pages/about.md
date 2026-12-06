@@ -24,7 +24,7 @@ Alternate: lzcchenzju [at] gmail.com <br>
 * Mechanics of puncture and fracture (穿刺与断裂力学)
 * Computational mechanics and machine learning (计算力学与机器学习)
 * Biomechanics and medicine (生物力学与医学)
-* Mechanical Metastructures (机械超结构)
+* Mechanical metastructures (机械超结构)
 
 # News
 <div style="max-height: 200px; overflow-y: auto; border: 1px solid #ddd; padding: 10px;">
