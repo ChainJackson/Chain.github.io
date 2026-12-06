@@ -40,7 +40,7 @@ redirect_from:
 
 
 # Academic Services
-* **Reviewers for Scientific Journals:** Journal of the Mechanics and Physics of Solids; Journal of Sound and Vibration; International Journal of Mechanical Sciences; Physics of Fluids; Scientific Reports; Acta Mechanica Solida Sinica; Chinese Journal of Solid Mechanics
+* **Reviewers for Scientific Journals:** Journal of the Mechanics and Physics of Solids; Journal of Sound and Vibration; International Journal of Mechanical Sciences; Physics of Fluids; Scientific Reports; Acta Mechanica Solida Sinica; Chinese Journal of Solid Mechanics; Schizophrenia Research
 * **Conference Services:**
   * Session Chair of Symposium 4 of ICCES2026
 
@@ -50,7 +50,7 @@ redirect_from:
 2. Fundamental mechanical problems in nanoimprint under multi-field coupling, supported by *the National Natural Science Foundation of China* (No. 125B2042), Jan. 2026 -- Dec. 2027, **Principal Investigator**, ¥ 300,000 **<font color="#8B0000">(国家自然科学基金青年学生基础研究项目)</font>**
 3. Mechanical theories and experimental methods for high-throughput characterization of long-term service performance of materials, supported by *the National Natural Science Foundation of China* (No. 12192210), Jan. 2022 -- Dec. 2026, Participant, ¥ 15,000,000 **<font color="#8B0000">(国家自然科学基金重大项目)</font>**
 
-
+<!---
 # Media Coverage
 * Exclusive: From attempt to passion: CHEN Lizichen’s journey of scientific research at Zhejiang University <br>
   * [Exclusive on ZJU](https://www.zju.edu.cn/english/_t874/2024/0528/c19573a2924548/page.htm), [X (Twitter)](https://x.com/ZJU_China/status/1803608709907484930),  [Linkedin](https://www.linkedin.com/posts/zhejiang-university_zju-studyatzju-superzjuer-activity-7209374401337704448-hN9g?utm_source=share&utm_medium=member_desktop), Weibo ([ZhejiangCampus](m.weibo.cn/status/Of7QS8Fs4); [HangzhouCampus](https://m.weibo.cn/status/Of7LjxDKL)), and WeChat public accounts ([ZJU](https://mp.weixin.qq.com/s/ocDpiH1evgu0lC6clD0T_g); [Hangzhou Alumni Association of ZJU](https://mp.weixin.qq.com/s/hgPPUlId1ASk3GYJuteChw); [ZJU Undegraduate Admission](https://mp.weixin.qq.com/s/4ECqVPKXkRgKxcXEpgoFcA); [ZJU Education Foundation](https://mp.weixin.qq.com/s/sugRH0bn7tv7SqtddBFnmA); [Chu Kochen Honors College Alumni Association](https://mp.weixin.qq.com/s/re9sKEER_Vus4Cxxx2r-kQ))
@@ -58,8 +58,6 @@ redirect_from:
   * [China National Radio](https://edu.cnr.cn/eduzt/2023jyzs/zxjy/20240418/t20240418_526671040.shtml), [ZJU micro-video](https://zdzsc.zju.edu.cn/2024/0418/c24412a2902718/page.htm), [Bilibili](https://www.bilibili.com/video/BV1ux421m735/?spm_id_from=333.999.0.0), [Rednote](http://xhslink.com/o/5QPBqQQKgXD), [ZJU official WeChat public account](https://mp.weixin.qq.com/s/c-xqX70BH4ymQNy3fSF6uA), [Chu Kochen Honors College Wechat public account](https://mp.weixin.qq.com/s?__biz=MjM5ODE5NzY0Nw==&mid=2651094067&idx=1&sn=947906fcc67a67824ff33fbfb826513f&chksm=bcb0f3e6d79f23c1dd3adf4f39be8e459be8ec7f255605560406f108e76ba6d02329873a2381&mpshare=1&srcid=0525cbBb5DNBR12hqnisyHk0&sharer_shareinfo=edcb8ba70a32eee91c713a874178163d&sharer_shareinfo_first=3ded1dca8e2aa73638a3e75c8e3bbfd7&from=timeline&scene=2&subscene=2&sessionid=1780394725&clicktime=1780394887&enterid=1780394887&ascene=45&fasttmpl_type=0&fasttmpl_fullversion=8284509-zh_CN-zip&fasttmpl_flag=0&realreporttime=1780394887302&devicetype=android-31&version=28004850&nettype=WIFI&lang=zh_CN&countrycode=CN&exportkey=n_ChQIAhIQRJmLTxbQkHLNNKviyuYG9BLhAQIE97dBBAEAAAAAAIWfI83gu2QAAAAOpnltbLcz9gKNyK89dVj0CiTAN2GInFItnvncG23In8DTSps1PGRgb%2FUznHrt4MdRIJY0jJfdDvhU6cwfrt5BysmMsqIUG8ZBGalxSvIDJiE%2Bfd11jFvhyZqzHRWulrF2rKrYrHHNdiEn4fp0E%2B5zNUjOSdbcYkR8t4xcuhV4mwbOPbe33VuoRQ3ERY%2B97MmpxbkL8AUUyLJywgCzmXzH6498t%2Bm%2BUyWTxjDF5r7rKtyHgnN2LrOCzu763PzR9XctkN6cRfTyiD3t7A%3D%3D&pass_ticket=gKXl8Im%2FdroCsFNtoiy1iIop26%2FpFnR4%2FOTzPxGf1pE92UGPAe3%2BsBfxitfZ6ovZ&wx_header=3), [ZJU-CKC1](https://weixin.qq.com/sph/AsxPi35c1P), and [ZJU-CKC2](https://weixin.qq.com/sph/ABF74oO8RM)
 * ZJU-China Team ranked Top 10 in iGEM 2023 (Undergraduate)
   * [Zhejiangdaxuebao](http://chainjackson.github.io/Chain.github.io/files/Zhejiangdaxuebao.pdf) and WeChat public account: ([ZJU](https://mp.weixin.qq.com/s/8qDXKrl9u2-eItqPqvAI5w) and [SAA](https://mp.weixin.qq.com/s/6mvYWUqJ7IlgojWjgcCM7w))
-
-<!---
 * [Launch Event of the Center of Excellence for Interdisciplinary Talent Cultivation in Digital-Intelligent Mechanics](https://mp.weixin.qq.com/s/4tIndO9v0_igg35yaGnHyA)
 * [Matriculation Ceremony of ZJU_SAA2026](https://mp.weixin.qq.com/s/2S8VBzmy4CxH0pQUtvDH2A)
 * [Zhejiang University Super Mentoring Team](http://chainjackson.github.io/Chain.github.io/files/%E9%99%88%E4%BC%9F%E7%90%83_20260428.pdf)
