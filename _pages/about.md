@@ -20,12 +20,9 @@ Alternate: lzcchenzju [at] gmail.com <br>
 **Researchers are welcome to exchange ideas and collaborate!** <br>
 
 # Research
-**Tactile Perception and Surface/Interface Intelligence (接触感知与表界面智能)**:
-* Multiphysics coupling (多物理场耦合)
-* Contact mechanics (接触力学)
+* Contact mechanics and tactile sensing (接触力学与触觉传感)
 * Mechanics of puncture and fracture (穿刺与断裂力学)
-* Tactile perception for robots (机器触觉感知)
-* Biomechanics (生物力学)
+* Biomechanics and medicine (生物力学与医学)
 
 # News
 <div style="max-height: 200px; overflow-y: auto; border: 1px solid #ddd; padding: 10px;">
