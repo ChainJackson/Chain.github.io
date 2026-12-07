@@ -20,6 +20,7 @@ Alternate: lzcchenzju [at] gmail.com <br>
 **Researchers are welcome to exchange ideas and collaborate!** <br>
 
 # Research
+* Multiphysics coupling (多物理场耦合)
 * Contact mechanics and tactile sensing (接触力学与触觉感知)
 * Biomechanics and medicine (生物力学与医学)
 * AI for science (人工智能驱动科学研究)
