@@ -24,6 +24,7 @@ Alternate: lzcchenzju [at] gmail.com <br>
 * Contact mechanics and tactile sensing (接触力学与触觉感知)
 * Biomechanics and medicine (生物力学与医学)
 * AI for science (人工智能驱动科学研究)
+* Design of mechanical structures (机械结构设计)
 
 # News
 <div style="max-height: 200px; overflow-y: auto; border: 1px solid #ddd; padding: 10px;">
