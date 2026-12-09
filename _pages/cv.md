@@ -35,9 +35,9 @@ redirect_from:
 
 
 # Academic Services
-* **Reviewers for Scientific Journals:** Journal of the Mechanics and Physics of Solids; Journal of Sound and Vibration; International Journal of Mechanical Sciences; Physics of Fluids; Scientific Reports; Acta Mechanica Solida Sinica; Chinese Journal of Solid Mechanics; Schizophrenia Research
 * **Conference Services:**
-  * Session Chair of Symposium 4 of ICCES2026
+  * Session Chair of ICCES2026 (Symposium 4)
+* **Reviewers for Scientific Journals:** Journal of the Mechanics and Physics of Solids (Sept. 2024--) and more than 20 other journals
 
 
 # Research Projects
