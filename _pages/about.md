@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Lizichen Chen[📄](http://chainjackson.github.io/Chain.github.io/files/CV_Lizichen%20CHEN_Latex.pdf) is a Ph.D. student in Department of Engineering Mechanics, Zhejiang University, supervised by Prof. [Weiqiu Chen](https://scholar.google.com/citations?user=VJFMmQMAAAAJ&hl=en&oi=ao) and Prof. [C.W. Lim](https://scholar.google.com/citations?user=50FxROwAAAAJ&hl=en). Chen received his B.E. degree from Chu Kochen Honors College of Zhejiang University, China, in 2024. His research interests include **multiphysics coupling** and **contact mechanics**. He has published over 20 papers with collaborators in international journals, including *J. Mech. Phys. Solids*. He has led or participated in several projects, including the NSFC Basic Research Project for Young Students, and the NSFC Major Program. He was selected for the Young Elite Scientist Sponsorship Program from CAST and the Qiushi Rising Star Program from Zhejiang University. He was awarded Zhilun Xu Excellent Student of Mechanics from CSTAM. He served as a Session Chair at international conferences such as ICCES.
+Lizichen Chen[📄](http://chainjackson.github.io/Chain.github.io/files/CV_Lizichen%20CHEN_Latex.pdf) is a Ph.D. student in Department of Engineering Mechanics, Zhejiang University, supervised by Prof. [Weiqiu Chen](https://scholar.google.com/citations?user=VJFMmQMAAAAJ&hl=en&oi=ao) and Prof. [C.W. Lim](https://scholar.google.com/citations?user=50FxROwAAAAJ&hl=en). Chen received his B.E. degree from Chu Kochen Honors College of Zhejiang University, China, in 2024. His research interests include **multiphysics coupling** and **contact mechanics**. He has published over 20 papers with collaborators in international journals, including *J. Mech. Phys. Solids*. He has led or participated in several projects, including the NSFC Basic Research Project for Young Students, and the NSFC Major Program. He was selected for the Young Elite Scientist Sponsorship Program from CAST and the Qiushi Rising Star Program from Zhejiang University.
 
 # Contact
 * **Address:** <br>
@@ -31,8 +31,8 @@ Alternate: lzcchenzju [at] gmail.com <br>
   [Nov. 2026] 受邀参加国家自然科学基金委员会第673期“双清论坛(青年)” <br>
   [Aug. 2026] 在ICCES 2026担任Session Chair，并作邀请报告 <br>
   [Mar. 2026] 在国家自然科学基金重大项目年度学术交流研讨会汇报课题进展 <br>
-  [Dec. 2025] 获得<b>国家自然科学基金青年学生基础研究项目</b>资助 <br>
-  [Dec. 2025] 入选<b>中国科协青年科技人才培育工程博士生专项计划</b> <br>
+  [Dec. 2025] 获得国家自然科学基金青年学生基础研究项目(博士研究生)资助 <br>
+  [Dec. 2025] 入选中国科协青年科技人才培育工程博士生专项计划 <br>
   [Dec. 2025] 入选浙江大学求是新星培养计划 <br>
   [May 2025]  在ICCES 2025分会场作主旨报告 (Keynote Talk) <br>
   [Dec. 2024] 获得中国力学学会徐芝纶力学优秀学生奖 <br>
