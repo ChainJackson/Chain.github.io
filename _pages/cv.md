@@ -24,8 +24,6 @@ redirect_from:
 * Zhilun Xu Excellent Student of Mechanics, *Chinese Society of Theoretical and Applied Mechanics*, 2024
 * National Scholarship, *Ministry of Education of the People's Republic of China*, 2026 & 2025 & 2023
 * iGEM Best Model Award, *iGEM Executive Judging Committee*, 2023
-* Zichen Scholarship, *Chu Kochen Honors College of Zhejiang University*, 2023
-
 
 # Representative Publications
 1.  **<u>L.Z.C. Chen</u>**, Y.K. Du, Y.F. Wang, Z.F. Li, Z.H. Du, Z.Z. He, R.Q. Xu, M. Destrade, G.F. Wang, C.W. Lim, and W.Q. Chen. Nonlinear thermoelastic contact between a rigid indenter and a wavy surface. ***Journal of the Mechanics and Physics of Solids***, vol. 219, 106905, 2027. doi:[10.1016/j.jmps.2026.106905](https://doi.org/10.1016/j.jmps.2026.106905) **<font color="#00008B">[Contact Mechanics]</font>**
