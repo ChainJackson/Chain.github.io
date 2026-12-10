@@ -37,7 +37,7 @@ redirect_from:
 # Academic Services
 * **Conference Services:**
   * Session Chair of ICCES2026 (Symposium 4)
-* **Reviewers for Scientific Journals:** Journal of the Mechanics and Physics of Solids (Sept. 2024--) and more than 20 other journals
+* **Reviewers for Scientific Journals:** Journal of the Mechanics and Physics of Solids (Sept. 2024--) and more than 10 other journals
 
 
 # Research Projects
