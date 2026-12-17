@@ -26,6 +26,21 @@ Alternate: lzcchenzju [at] gmail.com <br>
 * AI for science (人工智能驱动科学研究)
 * Design of mechanical structures (机械结构设计)
 
+<div style="display: flex; gap: 24px; align-items: flex-start;">
+  <div style="flex: 1; text-align: center;">
+    <img src="finger_pad_contact.png" alt="Single-finger indentation and torsion for inverting Young's modulus and Poisson's ratio of homogeneous materials" style="width: 100%; max-width: 420px;">
+    <p style="text-align: left;">
+      <strong>Left:</strong> A single finger performs indentation and torsion separately to obtain the Young's modulus and Poisson's ratio of homogeneous materials.
+    </p>
+  </div>
+  <div style="flex: 1; text-align: center;">
+    <img src="three_pad_contact.png" alt="Multiple fingers indenting simultaneously for inverting the full-field Young's modulus of heterogeneous materials" style="width: 100%; max-width: 420px;">
+    <p style="text-align: left;">
+      <strong>Right:</strong> Multiple fingers indent simultaneously to obtain the full-field Young's modulus distribution of heterogeneous materials.
+    </p>
+  </div>
+</div>
+
 # News
 <div style="max-height: 200px; overflow-y: auto; border: 1px solid #ddd; padding: 10px;">
   [Nov. 2026] 受邀参加国家自然科学基金委员会第673期“双清论坛(青年)” <br>
