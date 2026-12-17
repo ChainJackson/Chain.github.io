@@ -28,13 +28,13 @@ Alternate: lzcchenzju [at] gmail.com <br>
 
 <div style="display: flex; gap: 24px; align-items: flex-start;">
   <div style="flex: 1; text-align: center;">
-    <img src="http://chainjackson.github.io/Chain.github.io/files/finger_pad_contact.png" alt="Single-finger indentation and torsion for inverting Young's modulus and Poisson's ratio of homogeneous materials" style="width: 100%; max-width: 420px;">
+    <img src="http://chainjackson.github.io/Chain.github.io/files/finger_pad_contact.png" alt="Single-finger indentation and torsion for inverting Young's modulus and Poisson's ratio of homogeneous materials" style="width: 100%; height: 240px; object-fit: contain;">
     <p style="text-align: left;">
       <strong>Left:</strong> A single finger performs indentation and torsion separately to obtain the Young's modulus and Poisson's ratio of homogeneous materials.
     </p>
   </div>
   <div style="flex: 1; text-align: center;">
-    <img src="http://chainjackson.github.io/Chain.github.io/files/three_pad_contact.png" alt="Multiple fingers indenting simultaneously for inverting the full-field Young's modulus of heterogeneous materials" style="width: 100%; max-width: 420px;">
+    <img src="http://chainjackson.github.io/Chain.github.io/files/three_pad_contact.png" alt="Multiple fingers indenting simultaneously for inverting the full-field Young's modulus of heterogeneous materials" style="width: 100%; height: 240px; object-fit: contain;">
     <p style="text-align: left;">
       <strong>Right:</strong> Multiple fingers indent simultaneously to obtain the full-field Young's modulus distribution of heterogeneous materials.
     </p>
