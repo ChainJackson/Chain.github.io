@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Lizichen Chen[📄](http://chainjackson.github.io/Chain.github.io/files/CV_Lizichen%20CHEN_Latex.pdf) is a Ph.D. student in Department of Engineering Mechanics, Zhejiang University, supervised by Prof. [Weiqiu Chen](https://scholar.google.com/citations?user=VJFMmQMAAAAJ&hl=en&oi=ao) and Prof. [C.W. Lim](https://scholar.google.com/citations?user=50FxROwAAAAJ&hl=en). During his doctoral studies, he also benefited from the guidance of Prof. [Gangfeng Wang](https://scholar.google.com/citations?user=MB5AuWAAAAAJ&hl=en) (XJTU) and Prof. [Michel Destrade](https://scholar.google.com/citations?user=EQAvBLgAAAAJ&hl=en) (NUI Galway). Chen received his B.E. degree from Chu Kochen Honors College of Zhejiang University, China, in 2024. His research interests include **multiphysics coupling** and **contact mechanics**. He has published over 20 papers with collaborators in international journals, including *J. Mech. Phys. Solids*. He has led or participated in several projects, including the NSFC Basic Research Project for Young Students, and the NSFC Major Program. He was selected for the Young Elite Scientist Sponsorship Program from CAST and the Qiushi Rising Star Program from Zhejiang University.
+Lizichen Chen[📄](http://chainjackson.github.io/Chain.github.io/files/CV_Lizichen%20CHEN_Latex.pdf) is a Ph.D. student in Department of Engineering Mechanics, Zhejiang University, supervised by Prof. [Weiqiu Chen](https://scholar.google.com/citations?user=VJFMmQMAAAAJ&hl=en&oi=ao) and Prof. [C.W. Lim](https://scholar.google.com/citations?user=50FxROwAAAAJ&hl=en). During his doctoral studies, he also benefited from the guidance of Prof. [Gangfeng Wang](https://scholar.google.com/citations?user=MB5AuWAAAAAJ&hl=en) (XJTU) and Prof. [Michel Destrade](https://scholar.google.com/citations?user=EQAvBLgAAAAJ&hl=en) (NUIG). Chen received his B.E. degree from Chu Kochen Honors College of Zhejiang University, China, in 2024. His research interests include **contact mechanics and tactile sensing**, **multiphysics coupling**, **biomechanics and medicine**, and **AI for science**. He has published over 20 papers with collaborators in international journals, including *J. Mech. Phys. Solids*. He has led or participated in several projects, including the NSFC Basic Research Project for Young Students, and the NSFC Major Program. He was selected for the Young Elite Scientist Sponsorship Program from CAST and the Qiushi Rising Star Program from Zhejiang University.
 
 # Contact
 * **Address:** <br>
@@ -19,9 +19,9 @@ Primary: lzcchen [at] zju.edu.cn <br>
 Alternate: lzcchenzju [at] gmail.com <br>
 **Researchers are welcome to exchange ideas and collaborate!** <br>
 
-# Research
-* Multiphysics coupling (多物理场耦合)
+# Research (Tactile Intelligence)
 * Contact mechanics and tactile sensing (接触力学与触觉感知)
+* Multiphysics coupling (多物理场耦合)
 * Biomechanics and medicine (生物力学与医学)
 * AI for science (人工智能驱动科学研究)
 * Design of mechanical structures (机械结构设计)
@@ -30,13 +30,13 @@ Alternate: lzcchenzju [at] gmail.com <br>
   <div style="flex: 1; text-align: center;">
     <img src="http://chainjackson.github.io/Chain.github.io/files/finger_pad_contact.png" alt="Single-finger indentation and torsion for inverting Young's modulus and Poisson's ratio of homogeneous materials" style="width: 100%; height: 240px; object-fit: contain;">
     <p style="text-align: left;">
-      <strong>Left:</strong> A single finger performs indentation and torsion separately to obtain the Young's modulus and Poisson's ratio of homogeneous materials.
+      <strong>(a)</strong> A single finger performs indentation and torsion separately to obtain the Young's modulus and Poisson's ratio of homogeneous materials.
     </p>
   </div>
   <div style="flex: 1; text-align: center;">
     <img src="http://chainjackson.github.io/Chain.github.io/files/three_pad_contact.png" alt="Multiple fingers indenting simultaneously for inverting the full-field Young's modulus of heterogeneous materials" style="width: 100%; height: 240px; object-fit: contain;">
     <p style="text-align: left;">
-      <strong>Right:</strong> Multiple fingers indent simultaneously to obtain the full-field Young's modulus distribution of heterogeneous materials.
+      <strong>(b)</strong> Multiple fingers indent simultaneously to obtain the full-field Young's modulus distribution of heterogeneous materials.
     </p>
   </div>
 </div>
