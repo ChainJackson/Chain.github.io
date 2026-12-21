@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Lizichen Chen[📄](http://chainjackson.github.io/Chain.github.io/files/CV_Lizichen%20CHEN_Latex.pdf) is a Ph.D. student in Department of Engineering Mechanics, Zhejiang University, supervised by Prof. [Weiqiu Chen](https://scholar.google.com/citations?user=VJFMmQMAAAAJ&hl=en&oi=ao) and Prof. [C.W. Lim](https://scholar.google.com/citations?user=50FxROwAAAAJ&hl=en). During his doctoral studies, he also benefited from the guidance of Prof. [Gangfeng Wang](https://scholar.google.com/citations?user=MB5AuWAAAAAJ&hl=en) (XJTU) and Prof. [Michel Destrade](https://scholar.google.com/citations?user=EQAvBLgAAAAJ&hl=en) (NUIG). Chen received his B.E. degree from Chu Kochen Honors College of Zhejiang University, China, in 2024. His research interests include **contact mechanics and tactile sensing**, **multiphysics coupling**, **biomechanics and medicine**, and **AI for science**. He has published over 20 papers with collaborators in international journals, including *J. Mech. Phys. Solids*. He has led or participated in several projects, including the NSFC Basic Research Project for Young Students, and the NSFC Major Program. He was selected for the Young Elite Scientist Sponsorship Program from CAST and the Qiushi Rising Star Program from Zhejiang University.
+Lizichen Chen[📄](http://chainjackson.github.io/Chain.github.io/files/CV_Lizichen%20CHEN_Latex.pdf) is a Ph.D. student in Department of Engineering Mechanics, Zhejiang University, supervised by Prof. [Weiqiu Chen](https://scholar.google.com/citations?user=VJFMmQMAAAAJ&hl=en&oi=ao) and Prof. [C.W. Lim](https://scholar.google.com/citations?user=50FxROwAAAAJ&hl=en). During his doctoral studies, he also benefited from the guidance of Prof. [Gangfeng Wang](https://scholar.google.com/citations?user=MB5AuWAAAAAJ&hl=en) (XJTU) and Prof. [Michel Destrade](https://scholar.google.com/citations?user=EQAvBLgAAAAJ&hl=en) (NUIG). Chen received his B.E. degree from Chu Kochen Honors College of Zhejiang University, China, in 2024. His research interests include contact mechanics and tactile sensing, multiphysics coupling, and neural operator learning. Currently, Chen mainly focuses on **multiphysics-coupled contact elastography**. He has published over 20 papers with collaborators in international journals, including *J. Mech. Phys. Solids*. He has led or participated in several projects, including the NSFC Basic Research Project for Young Students, and the NSFC Major Program. He was selected for the Young Elite Scientist Sponsorship Program from CAST and the Qiushi Rising Star Program from Zhejiang University.
 
 # Contact
 * **Address:** <br>
@@ -22,8 +22,8 @@ Alternate: lzcchenzju [at] gmail.com <br>
 # Research (Tactile Intelligence)
 * Contact mechanics and tactile sensing (接触力学与触觉感知)
 * Multiphysics coupling (多物理场耦合)
-* Biomechanics and medicine (生物力学与医学)
-* AI for science (人工智能驱动科学研究)
+* Neural operator learning (神经算子学习)
+* Biomechanics (生物力学)
 * Design of mechanical structures (机械结构设计)
 
 <div style="display: flex; gap: 24px; align-items: flex-start;">
