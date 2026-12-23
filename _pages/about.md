@@ -30,13 +30,13 @@ Alternate: lzcchenzju [at] gmail.com <br>
   <div style="flex: 1; text-align: center;">
     <img src="http://chainjackson.github.io/Chain.github.io/files/finger_pad_contact.png" alt="Single-finger indentation and torsion for inverting Young's modulus and Poisson's ratio of homogeneous materials" style="width: 100%; height: 240px; object-fit: contain;">
     <p style="text-align: left;">
-      <strong>(a)</strong> A single finger performs indentation and torsion separately to obtain the Young's modulus and Poisson's ratio of homogeneous materials.
+      A single finger performs indentation and torsion separately to obtain the Young's modulus and Poisson's ratio of homogeneous materials.
     </p>
   </div>
   <div style="flex: 1; text-align: center;">
     <img src="http://chainjackson.github.io/Chain.github.io/files/three_pad_contact.png" alt="Multiple fingers indenting simultaneously for inverting the full-field Young's modulus of heterogeneous materials" style="width: 100%; height: 240px; object-fit: contain;">
     <p style="text-align: left;">
-      <strong>(b)</strong> Multiple fingers indent simultaneously to obtain the full-field Young's modulus distribution of heterogeneous materials.
+      Multiple fingers indent simultaneously to obtain the full-field Young's modulus distribution of heterogeneous materials.
     </p>
   </div>
 </div>
@@ -53,3 +53,6 @@ Alternate: lzcchenzju [at] gmail.com <br>
   [Dec. 2024] 获得中国力学学会徐芝纶力学优秀学生奖 <br>
   [Nov. 2023] ZJU-China团队获得iGEM Top 10, Gold Medal, Best Model Award等奖项 <br>
 </div>
+
+# Acknowledgments
+National Natural Science Foundation of China (NSFC) | China Association for Science and Technology (CAST) | Zhejiang University | StepFun: StepThesis
