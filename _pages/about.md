@@ -53,6 +53,6 @@ Alternate: lzcchenzju [at] gmail.com <br>
   [Dec. 2024] 获得中国力学学会徐芝纶力学优秀学生奖 <br>
   [Nov. 2023] ZJU-China团队获得iGEM Top 10, Gold Medal, Best Model Award等奖项 <br>
 </div>
-
+<br>
 # Acknowledgments
 National Natural Science Foundation of China (NSFC) | China Association for Science and Technology (CAST) | Zhejiang University | StepFun: StepThesis
