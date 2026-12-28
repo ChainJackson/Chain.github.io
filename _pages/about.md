@@ -20,40 +20,37 @@ Alternate: lzcchenzju [at] gmail.com <br>
 **Researchers are welcome to exchange ideas and collaborate!** <br>
 
 # Research (Tactile Intelligence)
-* Contact mechanics and tactile sensing (接触力学与触觉感知)
-* Multiphysics coupling (多物理场耦合)
-* Neural operator learning (神经算子学习)
-* Biomechanics (生物力学)
-* Design of mechanical structures (机械结构设计)
+* Contact mechanics and tactile sensing
+* Multiphysics coupling
+* Neural operator learning
+* Biomechanics
+* Design of mechanical structures
 
 <div style="display: flex; gap: 24px; align-items: flex-start;">
   <div style="flex: 1; text-align: center;">
     <img src="http://chainjackson.github.io/Chain.github.io/files/finger_pad_contact.png" alt="Single-finger indentation and torsion for inverting Young's modulus and Poisson's ratio of homogeneous materials" style="width: 100%; height: 240px; object-fit: contain;">
     <p style="text-align: left;">
-      A single finger performs indentation and torsion separately to obtain the Young's modulus and Poisson's ratio of homogeneous materials.
+      A single sensor performs indentation and torsion separately to obtain the Young's modulus and Poisson's ratio of homogeneous materials.
     </p>
   </div>
   <div style="flex: 1; text-align: center;">
     <img src="http://chainjackson.github.io/Chain.github.io/files/three_pad_contact.png" alt="Multiple fingers indenting simultaneously for inverting the full-field Young's modulus of heterogeneous materials" style="width: 100%; height: 240px; object-fit: contain;">
     <p style="text-align: left;">
-      Multiple fingers indent simultaneously to obtain the full-field Young's modulus distribution of heterogeneous materials.
+      Multiple sensors indent simultaneously to obtain the full-field Young's modulus distribution of heterogeneous materials.
     </p>
   </div>
 </div>
 
 # News
 <div style="max-height: 200px; overflow-y: auto; border: 1px solid #ddd; padding: 10px;">
-  [Nov. 2026] 受邀参加国家自然科学基金委员会第673期“双清论坛(青年)” <br>
-  [Aug. 2026] 在ICCES 2026担任Session Chair，并作邀请报告 <br>
-  [Mar. 2026] 在国家自然科学基金重大项目年度学术交流研讨会汇报课题进展 <br>
-  [Dec. 2025] 获得国家自然科学基金青年学生基础研究项目(博士研究生)资助 <br>
-  [Dec. 2025] 入选中国科协青年科技人才培育工程博士生专项计划 <br>
-  [Dec. 2025] 入选浙江大学求是新星培养计划 <br>
-  [May 2025]  在ICCES 2025分会场作主旨报告 (Keynote Talk) <br>
-  [Dec. 2024] 获得中国力学学会徐芝纶力学优秀学生奖 <br>
-  [Nov. 2023] ZJU-China团队获得iGEM Top 10, Gold Medal, Best Model Award等奖项 <br>
+  [Nov. 2026] Invited to participate in the 673rd “Shuangqing Forum (Youth)” of the National Natural Science Foundation of China (NSFC) <br>
+  [Aug. 2026] Served as a Session Chair at ICCES 2026 and delivered an invited talk <br>
+  [Mar. 2026] Presented project progress at the Annual Academic Exchange Symposium of the NSFC Major Program <br>
+  [Dec. 2025] Funded by the NSFC Basic Research Project for Young Students <br>
+  [Dec. 2025] Selected for the Young Elite Scientist Sponsorship Program of the China Association for Science and Technology (CAST) <br>
+  [Dec. 2025] Selected for the Zhejiang University Qiushi Rising Star Program <br>
+  [May 2025]  Delivered a Keynote Talk at an ICCES 2025 parallel session <br>
+  [Dec. 2024] Awarded the Excellent Student of Mechanics by the Chinese Society of Theoretical and Applied Mechanics (CSTAM) <br>
+  [Nov. 2023] ZJU-China team received iGEM Top 10, Gold Medal, and Best Model Award, among other honors <br>
 </div>
 <br>
-
-# Acknowledgments
-National Natural Science Foundation of China (NSFC) | China Association for Science and Technology (CAST) | Zhejiang University | StepFun: StepThesis
