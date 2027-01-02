@@ -19,12 +19,12 @@ main:
 
   - title: "Teaching"
     url: /teaching/    
-        
+
+  - title: "Members"
+    url: /markdown/
+
   #- title: "Blog Posts"
   #  url: /year-archive/
     
   - title: "CV"
     url: /cv/
-    
-#  - title: "Codes"
-#    url: /markdown/
